@@ -32,7 +32,7 @@ targets:
     workspace:
       host: https://adb-7405612856653234.14.azuredatabricks.net:443
       # We explicitly deploy to /Workspace/Users/vsyadav@vsuritha.onmicrosoft.com to make sure we only have a single copy.
-      root_path: /Workspace/Users/vsyadav@vsuritha.onmicrosoft.com/adb_bundle/${bundle.name}/${bundle.target}
+      root_path: /Workspace/Users/vsyadav@vsuritha.onmicrosoft.com/adb_bundle/prod/${bundle.name}
     variables:
       catalog: ws_databricks_course
       schema: ${workspace.current_user.short_name}

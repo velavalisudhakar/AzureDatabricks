@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "config": {
+    "bundle": {
+      "name": "dabproject",
+      "target": "prod",
+      "mode": "production",
+      "git": {
+        "branch": "feature_sudhav1",
+        "origin_url": "https://github.com/velavalisudhakar/AzureDatabricks.git",
+        "commit": "94ed3d93ae3524e2053d89cf922bfad8395a1c9d",
+        "bundle_root_path": "dev/dabproject_dev"
+      }
+    },
+    "workspace": {
+      "file_path": "/Workspace/Users/vsyadav@vsuritha.onmicrosoft.com/adb_bundle/prod/dabproject/files"
+    },
+    "resources": {},
+    "presets": {
+      "source_linked_deployment": false
+    }
+  },
+  "extra": {
+    "git_folder_path": "/Workspace/Users/vsyadav@vsuritha.onmicrosoft.com/adb_bundle"
+  }
+}
